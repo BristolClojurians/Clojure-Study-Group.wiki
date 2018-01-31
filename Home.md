@@ -3,4 +3,4 @@ Welcome to the Clojure-Study-Group wiki!
 Suggested Topics:
 * ClojureScript
 * [clojure.spec](https://clojure.org/about/spec)
-* [www.gnu.org/software/emacs/manual/eintr.html](Emacs Lisp) and other Lisps
+* [Emacs Lisp](www.gnu.org/software/emacs/manual/eintr.html) and other Lisps
